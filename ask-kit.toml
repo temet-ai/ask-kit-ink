@@ -14,6 +14,7 @@ acts = [
   "adding or editing test files, stub streams, fixtures and the package.json test and bundle scripts",
   "installing or updating packages, running the tests, the typecheck or the build (belongs to the npm kit)",
 ]
+fits = [{ file = "package.json", has = '"ink"\s*:' }]
 
 [[settings]]
 key = "INK_REPO"
